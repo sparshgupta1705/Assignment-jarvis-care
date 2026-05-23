@@ -1,0 +1,40 @@
+# Boericke Materia Medica Scraper
+
+Python web scraper for Boericke's Homoeopathic Materia Medica.
+
+This scraper crawls all A–Z remedy index pages from:
+
+http://homeoint.org/books/boericmm/
+
+and extracts structured remedy information into a JSON dataset.
+
+---
+
+# Features
+
+- Scrapes all A–Z remedy pages
+- Extracts:
+  - abbreviation
+  - full remedy name
+  - common name
+  - general description
+  - organ system sections
+  - relationships
+- Stores output in structured JSON format
+- Resumable scraping
+- Failed URL logging
+- Request delay for respectful scraping
+
+---
+
+# Project Structure
+
+```txt
+boericke-scraper/
+│
+├── scraper.py
+├── requirements.txt
+├── README.md
+├── boericke_remedies.json
+├── sample_output.json
+└── failed_urls.txt
